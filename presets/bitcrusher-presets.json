@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "https://robotvoicemaker.com/bitcrusher-online",
+  "description": "5 vintage Web Audio bitcrusher and sample-rate decimation presets for 8-bit games, handheld consoles, 12-bit hardware samplers, and lo-fi mic vocals.",
+  "presets": [
+    {
+      "id": "gameboy",
+      "name": "Handheld 4-Bit",
+      "bitDepth": 4,
+      "sampleRateHz": 8000,
+      "lowpassHz": 6500,
+      "mixPercent": 100,
+      "useCase": "Classic 4-bit handheld game voice clips and gritty chiptune SFX."
+    },
+    {
+      "id": "nes-lofi",
+      "name": "8-Bit Console",
+      "bitDepth": 6,
+      "sampleRateHz": 11000,
+      "lowpassHz": 8500,
+      "mixPercent": 95,
+      "useCase": "Retro home console DPCM-style speech and pixel-art game dialogue."
+    },
+    {
+      "id": "sampler-12",
+      "name": "12-Bit Sampler",
+      "bitDepth": 12,
+      "sampleRateHz": 22000,
+      "lowpassHz": 14000,
+      "mixPercent": 85,
+      "useCase": "Late-80s hardware drum machine & boom-bap crunch without losing intelligibility."
+    },
+    {
+      "id": "glitch-1bit",
+      "name": "1-Bit Glitch",
+      "bitDepth": 1.5,
+      "sampleRateHz": 5500,
+      "lowpassHz": 4500,
+      "mixPercent": 100,
+      "useCase": "Extreme aliased destruction for broken robots, horror distortion, and glitch transitions."
+    },
+    {
+      "id": "crunchy-mic",
+      "name": "Crunchy 90s Mic",
+      "bitDepth": 5,
+      "sampleRateHz": 6500,
+      "lowpassHz": 3400,
+      "mixPercent": 100,
+      "useCase": "Lo-fi telephone, walkie-talkie, and early 90s multimedia headset mic effect."
+    }
+  ]
+}
