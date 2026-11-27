@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: Robot Voice Maker DSP Handbook
+  structure:
+    - type: space
+      key: dsp-handbook
+      title: DSP Handbook
+      path: handbook
+      default: true
+      content:
+        directory: ./docs
