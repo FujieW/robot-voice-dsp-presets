@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "https://robotvoicemaker.com/voice-distorter-online",
+  "description": "6 Web Audio 4x-oversampled WaveShaper distortion presets with pre-EQ bass boost, DC-blocking filter, tone low-pass, and output peak limiting.",
+  "presets": [
+    {
+      "id": "blown-mic",
+      "name": "Blown Headset Mic",
+      "mode": "hardclip",
+      "drivePercent": 84,
+      "bassBoostDb": 18,
+      "highpassHz": 75,
+      "midPeakDb": 3,
+      "toneLowpassHz": 4200,
+      "mixPercent": 100,
+      "useCase": "Overloaded gaming headset microphone clipping for voice chat clips and comedy edits."
+    },
+    {
+      "id": "bass-boost",
+      "name": "Overdriven Bass Boost",
+      "mode": "overdrive",
+      "drivePercent": 74,
+      "bassBoostDb": 24,
+      "highpassHz": 38,
+      "midPeakDb": 1,
+      "toneLowpassHz": 6200,
+      "mixPercent": 100,
+      "useCase": "Thick sub-heavy low-shelf saturation driving soft tanh overdrive."
+    },
+    {
+      "id": "megaphone",
+      "name": "Megaphone Bullhorn",
+      "mode": "hardclip",
+      "drivePercent": 68,
+      "bassBoostDb": -6,
+      "highpassHz": 650,
+      "midPeakDb": 12,
+      "toneLowpassHz": 2800,
+      "mixPercent": 100,
+      "useCase": "Sharp mid-focused PA bullhorn shout with tight 650 Hz high-pass cut."
+    },
+    {
+      "id": "warm-tube",
+      "name": "Warm Tube Grit",
+      "mode": "overdrive",
+      "drivePercent": 44,
+      "bassBoostDb": 4,
+      "highpassHz": 70,
+      "midPeakDb": 2,
+      "toneLowpassHz": 10500,
+      "mixPercent": 75,
+      "useCase": "Musical parallel soft saturation for vocals, drums, and synth leads."
+    },
+    {
+      "id": "broken-radio",
+      "name": "Broken Walkie-Talkie",
+      "mode": "radio",
+      "drivePercent": 78,
+      "bassBoostDb": -6,
+      "highpassHz": 560,
+      "midPeakDb": 9,
+      "toneLowpassHz": 2400,
+      "mixPercent": 100,
+      "useCase": "Narrowband dispatch radio with dead-zone crossover grit."
+    },
+    {
+      "id": "extreme-fuzz",
+      "name": "Extreme Fuzz",
+      "mode": "fuzz",
+      "drivePercent": 96,
+      "bassBoostDb": 14,
+      "highpassHz": 65,
+      "midPeakDb": 4,
+      "toneLowpassHz": 5200,
+      "mixPercent": 100,
+      "useCase": "Aggressive sine-folded wave destruction for SFX, transitions, and heavy distortion."
+    }
+  ]
+}

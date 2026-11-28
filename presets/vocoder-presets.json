@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "https://robotvoicemaker.com/vocoder-online",
+  "description": "6 client-side Web Audio channel vocoder presets (8 to 16 logarithmically spaced bandpass filter bands, polyphonic synth carriers, and consonant sibilance blending).",
+  "presets": [
+    {
+      "id": "electro-chord",
+      "name": "Electro Chord",
+      "carrier": "minor",
+      "pitchHz": 110,
+      "musicalNote": "A2",
+      "bands": 16,
+      "sibilancePercent": 35,
+      "mixPercent": 100,
+      "useCase": "Classic electronic vocal hooks, dark synthwave choruses, and harmonized sci-fi speech."
+    },
+    {
+      "id": "analog-saw",
+      "name": "Analog Saw Lead",
+      "carrier": "saw",
+      "pitchHz": 130.81,
+      "musicalNote": "C3",
+      "bands": 16,
+      "sibilancePercent": 30,
+      "mixPercent": 100,
+      "useCase": "Cutting dual-detuned sawtooth robotic lead vocals that slice through drum mixes."
+    },
+    {
+      "id": "synth-choir",
+      "name": "Major Synth Choir",
+      "carrier": "major",
+      "pitchHz": 146.83,
+      "musicalNote": "D3",
+      "bands": 16,
+      "sibilancePercent": 25,
+      "mixPercent": 100,
+      "useCase": "Bright uplifting major-triad synth choir harmonies for intros and synth-pop."
+    },
+    {
+      "id": "retro-8band",
+      "name": "Retro 8-Band",
+      "carrier": "square",
+      "pitchHz": 98.0,
+      "musicalNote": "G2",
+      "bands": 8,
+      "sibilancePercent": 20,
+      "mixPercent": 100,
+      "useCase": "Vintage late-1970s hardware vocoder crunch with wide resonant square-pulse steps."
+    },
+    {
+      "id": "cyber-fifth",
+      "name": "Cyber Power Fifth",
+      "carrier": "fifth",
+      "pitchHz": 82.41,
+      "musicalNote": "E2",
+      "bands": 12,
+      "sibilancePercent": 35,
+      "mixPercent": 100,
+      "useCase": "Heavy futuristic power-fifth bass speech for sci-fi trailers and game dialogue."
+    },
+    {
+      "id": "whisper-pad",
+      "name": "Soft Vocal Pad",
+      "carrier": "detuned",
+      "pitchHz": 164.81,
+      "musicalNote": "E3",
+      "bands": 16,
+      "sibilancePercent": 45,
+      "mixPercent": 78,
+      "useCase": "Dreamy hybrid human-plus-synth pad vocals with extra consonant clarity."
+    }
+  ]
+}

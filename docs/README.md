@@ -13,6 +13,9 @@ Every preset and signal-processing parameter documented in this handbook powers 
 | **Robot Voice Studio** | 8 clean AI & sci-fi presets for text, microphone, and MP3/WAV uploads | [Robot Voice Generator](https://robotvoicemaker.com/) |
 | **Bitcrusher Quantizer** | 1-bit to 12-bit depth reduction, sample-rate decimation & A/B bypass | [Bitcrusher Online](https://robotvoicemaker.com/bitcrusher-online) |
 | **1982 Formant Synth** | Original Software Automatic Mouth (`Speed`, `Pitch`, `Throat`, `Mouth`) | [SAM Voice Generator](https://robotvoicemaker.com/sam-voice-generator) |
+| **16-Band Vocoder** | 8/12/16-band channel vocoder with polyphonic synth chords & A/B compare | [Vocoder Online](https://robotvoicemaker.com/vocoder-online) |
+| **VHS Horror TTS** | 8 trademark-free VHS tape hiss, wow/flutter warble & dark reverb presets | [Analog Horror Voice Generator](https://robotvoicemaker.com/analog-horror-voice-generator) |
+| **Audio Distorter** | 4x oversampled WaveShaper blown mic, bass boost, megaphone & fuzz | [Voice Distorter Online](https://robotvoicemaker.com/voice-distorter-online) |
 | **Licensing Terms** | Personal & commercial rights for YouTube, indie games, and podcasts | [Commercial Use License](https://robotvoicemaker.com/license) |
 
 ---

@@ -1,12 +1,15 @@
-# Robot Voice DSP Presets (Web Audio API + 1982 SAM + Bitcrusher)
+# Robot Voice DSP Presets (Web Audio API · SAM · Vocoder · VHS · Distortion)
 
-Open-source JSON presets and a zero-dependency Web Audio API reference helper for generating **robot voices**, **1982 Software Automatic Mouth (SAM)** retro formant speech, and **8-bit / lo-fi bitcrushed vocals** completely client-side in the browser.
+Open-source JSON presets and a zero-dependency Web Audio API reference helper for generating **robot voices**, **1982 Software Automatic Mouth (SAM)** retro formant speech, **16-band synth vocoder vocals**, **VHS analog horror voices**, **overdriven voice distortion**, and **8-bit bitcrushed audio** completely client-side in the browser.
 
-All 20 presets in this repository power the free, 100% browser-local audio tools at **[Robot Voice Maker](https://robotvoicemaker.com/)** (zero server uploads, instant WAV & MP3 export):
+All **40 presets** in this repository power the free, 100% browser-local audio studio at **[Robot Voice Maker](https://robotvoicemaker.com/)** (zero server uploads, instant WAV & MP3 export):
 
 - **Main Studio**: [robot voice generator](https://robotvoicemaker.com/) — 8 clean AI & sci-fi robot presets (text-to-speech, mic, or MP3/WAV upload)
 - **Retro Formant Synth**: [1982 SAM voice generator](https://robotvoicemaker.com/sam-voice-generator) — authentic `sam-js` formant controls (`Speed`, `Pitch`, `Throat`, `Mouth`, Sing & Phonetic modes)
 - **8-Bit Audio Quantizer**: [free online audio bitcrusher](https://robotvoicemaker.com/bitcrusher-online) — bit-depth reduction, sample-rate decimation, low-pass filtering, and A/B bypass
+- **16-Band Channel Vocoder**: [vocoder online](https://robotvoicemaker.com/vocoder-online) — 8/12/16-band Web Audio filter bank with polyphonic synth chord carriers & consonant clarity
+- **VHS Horror Audio**: [analog horror voice generator](https://robotvoicemaker.com/analog-horror-voice-generator) — 8 trademark-free VHS tape hiss, wow/flutter warble, EAS alert, and dark reverb presets
+- **WaveShaper Overdrive**: [voice distorter online](https://robotvoicemaker.com/voice-distorter-online) — 4x oversampled blown headset mic, bass boost, megaphone, and extreme fuzz with live A/B bypass
 
 ---
 
@@ -15,12 +18,16 @@ All 20 presets in this repository power the free, 100% browser-local audio tools
 ```text
 robot-voice-dsp-presets/
 ├── presets/
-│   ├── robot-voice-presets.json   # 8 Clean AI, Sci-Fi, Intercom, Mech & Retro presets
-│   ├── sam-1982-presets.json      # 7 1982 Software Automatic Mouth formant presets
-│   └── bitcrusher-presets.json    # 5 Vintage 1-bit to 12-bit audio bitcrusher presets
+│   ├── robot-voice-presets.json     # 8 Clean AI, Sci-Fi, Intercom, Mech & Retro presets
+│   ├── sam-1982-presets.json        # 7 1982 Software Automatic Mouth formant presets
+│   ├── bitcrusher-presets.json      # 5 Vintage 1-bit to 12-bit audio bitcrusher presets
+│   ├── vocoder-presets.json         # 6 Multi-band Web Audio channel vocoder presets
+│   ├── analog-horror-presets.json   # 8 VHS tape, EAS alert & found-footage horror presets
+│   └── voice-distorter-presets.json # 6 4x-oversampled WaveShaper audio distortion presets
+├── docs/                            # GitBook DSP Handbook source
 ├── examples/
-│   └── apply-dsp-preset.js        # Zero-dependency Web Audio API (OfflineAudioContext) helper
-└── LICENSE                        # MIT License
+│   └── apply-dsp-preset.js          # Zero-dependency Web Audio API (OfflineAudioContext) helper
+└── LICENSE                          # MIT License
 ```
 
 ---
@@ -74,6 +81,53 @@ Live interactive test: **[8-bit voice crusher & audio bitcrusher](https://robotv
 
 ---
 
+## 4. 16-Band Channel Vocoder Presets (`presets/vocoder-presets.json`)
+
+Live interactive test: **[vocoder online](https://robotvoicemaker.com/vocoder-online)**
+
+| ID | Preset Name | Carrier Synth | Pitch | Bands | Sibilance | Dry/Wet Mix |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| `electro-chord` | Electro Chord | Minor Triad | `110 Hz (A2)` | `16` | `35%` | `100%` |
+| `analog-saw` | Analog Saw Lead | Dual Saw | `131 Hz (C3)` | `16` | `30%` | `100%` |
+| `synth-choir` | Major Synth Choir | Major Triad | `147 Hz (D3)` | `16` | `25%` | `100%` |
+| `retro-8band` | Retro 8-Band | Square Pulse | `98 Hz (G2)` | `8` | `20%` | `100%` |
+| `cyber-fifth` | Cyber Power Fifth | Power 5th + Sub | `82 Hz (E2)` | `12` | `35%` | `100%` |
+| `whisper-pad` | Soft Vocal Pad | Detuned Pad | `165 Hz (E3)` | `16` | `45%` | `78%` |
+
+---
+
+## 5. Analog Horror & VHS Tape Presets (`presets/analog-horror-presets.json`)
+
+Live interactive test: **[analog horror voice generator](https://robotvoicemaker.com/analog-horror-voice-generator)**
+
+| ID | Preset Name | Engine | Speed / Pitch | Warble | Tape Hiss | Low-Pass | Reverb |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `vhs-broadcast` | 1982 VHS Broadcast | `sam` | `0.88x` / `-2 st` | `35%` | `28%` | `3,100 Hz` | `30%` |
+| `eas-alert` | Emergency Alert | `clear` | `0.86x` / `-2 st` | `18%` | `22%` | `2,700 Hz` | `22%` |
+| `corrupted-tape` | Corrupted VHS | `sam` | `0.84x` / `-4 st` | `78%` | `42%` | `2,500 Hz` | `35%` |
+| `hollow-void` | Hollow Void | `clear` | `0.80x` / `-6 st` | `30%` | `24%` | `2,300 Hz` | `68%` |
+| `uncanny-tts` | Uncanny Archival | `sam` (Sing) | `0.86x` / `-3 st` | `28%` | `25%` | `3,400 Hz` | `28%` |
+| `midnight-am` | Midnight AM Radio | `clear` | `0.90x` / `-1 st` | `22%` | `48%` | `2,200 Hz` | `18%` |
+| `deep-entity` | Deep Shadow | `sam` | `0.78x` / `-8 st` | `42%` | `30%` | `2,100 Hz` | `58%` |
+| `broken-crt` | Broken CRT Glitch | `sam` (Sing) | `0.92x` / `-2 st` | `55%` | `38%` | `3,600 Hz` | `20%` |
+
+---
+
+## 6. Voice & Audio Distorter Presets (`presets/voice-distorter-presets.json`)
+
+Live interactive test: **[voice distorter online](https://robotvoicemaker.com/voice-distorter-online)**
+
+| ID | Preset Name | Curve | Drive | Bass Boost | High-Pass | Tone Low-Pass | Wet Mix |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `blown-mic` | Blown Headset Mic | `hardclip` | `84%` | `+18 dB` | `75 Hz` | `4,200 Hz` | `100%` |
+| `bass-boost` | Overdriven Bass Boost | `overdrive` | `74%` | `+24 dB` | `38 Hz` | `6,200 Hz` | `100%` |
+| `megaphone` | Megaphone Bullhorn | `hardclip` | `68%` | `-6 dB` | `650 Hz` | `2,800 Hz` | `100%` |
+| `warm-tube` | Warm Tube Grit | `overdrive` | `44%` | `+4 dB` | `70 Hz` | `10,500 Hz` | `75%` |
+| `broken-radio` | Broken Walkie-Talkie | `radio` | `78%` | `-6 dB` | `560 Hz` | `2,400 Hz` | `100%` |
+| `extreme-fuzz` | Extreme Fuzz | `fuzz` | `96%` | `+14 dB` | `65 Hz` | `5,200 Hz` | `100%` |
+
+---
+
 ## Quick Usage (Browser Web Audio API)
 
 ```js
@@ -86,11 +140,14 @@ const preset = bitcrusherData.presets.find((p) => p.id === "gameboy");
 const crushedBuffer = await renderPresetOffline(sourceAudioBuffer, preset);
 ```
 
-To try every preset directly in your browser without writing code—or export uncompressed 16-bit PCM WAV / 128 kbps MP3 files locally—use:
+To try all 40 presets directly in your browser without writing code—or export uncompressed 16-bit PCM WAV / 128 kbps MP3 files locally—use:
 
 - [Robot Voice Generator](https://robotvoicemaker.com/)
 - [SAM Voice Generator](https://robotvoicemaker.com/sam-voice-generator)
 - [Bitcrusher Online](https://robotvoicemaker.com/bitcrusher-online)
+- [Vocoder Online](https://robotvoicemaker.com/vocoder-online)
+- [Analog Horror Voice Generator](https://robotvoicemaker.com/analog-horror-voice-generator)
+- [Voice Distorter Online](https://robotvoicemaker.com/voice-distorter-online)
 
 ---
 
