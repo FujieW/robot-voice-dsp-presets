@@ -143,11 +143,23 @@ const crushedBuffer = await renderPresetOffline(sourceAudioBuffer, preset);
 To try all 40 presets directly in your browser without writing code—or export uncompressed 16-bit PCM WAV / 128 kbps MP3 files locally—use:
 
 - [Robot Voice Generator](https://robotvoicemaker.com/)
-- [SAM Voice Generator](https://robotvoicemaker.com/sam-voice-generator)
-- [Bitcrusher Online](https://robotvoicemaker.com/bitcrusher-online)
 - [Vocoder Online](https://robotvoicemaker.com/vocoder-online)
 - [Analog Horror Voice Generator](https://robotvoicemaker.com/analog-horror-voice-generator)
+- [Bitcrusher Online](https://robotvoicemaker.com/bitcrusher-online)
+- [Alien Voice Changer](https://robotvoicemaker.com/alien-voice-changer)
+- [Radio Voice Generator](https://robotvoicemaker.com/radio-voice-generator)
+- [Creepy Voice Generator](https://robotvoicemaker.com/creepy-voice-generator)
+- [SAM Voice Generator](https://robotvoicemaker.com/sam-voice-generator)
 - [Voice Distorter Online](https://robotvoicemaker.com/voice-distorter-online)
+
+---
+
+## Companion Docs, Interactive Demo & CC0 Audio Pack
+
+- **DSP Technical Handbook (GitBook)**: [faddei-tools.gitbook.io/robot-voice-generator](https://faddei-tools.gitbook.io/robot-voice-generator/) — parameter tables, offline Web Audio routing notes, and preset recipes
+- **30 Free CC0 Retro Robot Voice WAVs**: downloadable on [OpenGameArt.org](https://opengameart.org/content/retro-robot-voice-pack-%E2%80%93-30-free-cc0-sci-fi-horror-game-voices) and [Itch.io](https://fujiew.itch.io/retro-robot-voice-pack-cc0) (44.1 kHz / 16-bit PCM mono WAVs for indie games & game jams)
+- **SourceForge Release Mirror**: [sourceforge.net/projects/robotvoicemaker](https://sourceforge.net/projects/robotvoicemaker/) — mirrored repository and CC0 audio pack downloads
+- **Interactive Preset Audition (Hugging Face Spaces)**: [FaddeiW/robot-voice-dsp-studio](https://huggingface.co/spaces/FaddeiW/robot-voice-dsp-studio) — browser preset explorer
 
 ---
 
