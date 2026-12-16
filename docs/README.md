@@ -16,6 +16,8 @@ Every preset and signal-processing parameter documented in this handbook powers 
 | **16-Band Vocoder** | 8/12/16-band channel vocoder with polyphonic synth chords & A/B compare | [Vocoder Online](https://robotvoicemaker.com/vocoder-online) |
 | **VHS Horror TTS** | 8 trademark-free VHS tape hiss, wow/flutter warble & dark reverb presets | [Analog Horror Voice Generator](https://robotvoicemaker.com/analog-horror-voice-generator) |
 | **Audio Distorter** | 4x oversampled WaveShaper blown mic, bass boost, megaphone & fuzz | [Voice Distorter Online](https://robotvoicemaker.com/voice-distorter-online) |
+| **Voice Pitch Tracker** | Voiced-only YIN F0 frequency checker (`50–600 Hz`), note mapping & PNG card | [Voice Hz Test](https://robotvoicemaker.com/voice-hz-test) |
+| **Vocal Spectrogram** | 1024-pt Hann FFT (`80–6,000 Hz`), 5-dimension singing rating & EQ tips | [Vocal Analyzer](https://robotvoicemaker.com/vocal-analyzer) |
 | **Licensing Terms** | Personal & commercial rights for YouTube, indie games, and podcasts | [Commercial Use License](https://robotvoicemaker.com/license) |
 
 ---

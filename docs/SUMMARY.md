@@ -6,4 +6,5 @@
 * [16-Band Channel Vocoder Guide](vocoder-guide.md)
 * [Analog Horror & VHS Tape Voice Guide](analog-horror-guide.md)
 * [Voice & Audio Distorter Guide](voice-distorter-guide.md)
+* [Voice Pitch (Hz) & Vocal Analysis Guide](voice-pitch-and-vocal-analysis.md)
 * [Export Formats, Privacy & Commercial License](export-and-commercial-license.md)

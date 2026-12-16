@@ -10,6 +10,8 @@ All **40 presets** in this repository power the free, 100% browser-local audio s
 - **16-Band Channel Vocoder**: [vocoder online](https://robotvoicemaker.com/vocoder-online) — 8/12/16-band Web Audio filter bank with polyphonic synth chord carriers & consonant clarity
 - **VHS Horror Audio**: [analog horror voice generator](https://robotvoicemaker.com/analog-horror-voice-generator) — 8 trademark-free VHS tape hiss, wow/flutter warble, EAS alert, and dark reverb presets
 - **WaveShaper Overdrive**: [voice distorter online](https://robotvoicemaker.com/voice-distorter-online) — 4x oversampled blown headset mic, bass boost, megaphone, and extreme fuzz with live A/B bypass
+- **Voice Pitch & Frequency Test**: [voice Hz test](https://robotvoicemaker.com/voice-hz-test) — browser-local voiced-only YIN F0 pitch tracker (`50–600 Hz`), musical note mapping, and PNG result card export
+- **Singing & Vocal Spectrogram**: [vocal analyzer](https://robotvoicemaker.com/vocal-analyzer) — live 1024-pt Hann FFT spectrogram (`80–6,000 Hz`), YIN F0 (`65–1,100 Hz`), 5-dimension vocal rating, EQ mixing tips, and PNG report card
 
 ---
 
@@ -151,6 +153,8 @@ To try all 40 presets directly in your browser without writing code—or export 
 - [Creepy Voice Generator](https://robotvoicemaker.com/creepy-voice-generator)
 - [SAM Voice Generator](https://robotvoicemaker.com/sam-voice-generator)
 - [Voice Distorter Online](https://robotvoicemaker.com/voice-distorter-online)
+- [Voice Hz Test](https://robotvoicemaker.com/voice-hz-test)
+- [Vocal Analyzer](https://robotvoicemaker.com/vocal-analyzer)
 
 ---
 
