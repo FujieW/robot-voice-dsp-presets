@@ -1,8 +1,66 @@
-# Robot Voice DSP Presets (Web Audio API · SAM · Vocoder · VHS · Distortion)
+<div align="center">
+  <h1>🤖 Robot Voice DSP Presets</h1>
+  <h3>40 Open-Source Web Audio API DSP Presets — Zero GPU · Zero Uploads · 100% Commercial-Safe</h3>
+  <p>
+    <a href="https://robotvoicemaker.com/">Live Studio</a> ·
+    <a href="https://robotvoicemaker.com/bitcrusher-online">8-Bit Bitcrusher</a> ·
+    <a href="https://robotvoicemaker.com/analog-horror-voice-generator">Analog Horror VHS</a> ·
+    <a href="https://robotvoicemaker.com/sam-voice-generator">1982 SAM Synth</a> ·
+    <a href="https://faddei-tools.gitbook.io/robot-voice-generator/">DSP Handbook</a> ·
+    <a href="https://robotvoicemaker.com/license">Commercial License</a>
+  </p>
+  <p><sub>
+    <strong lang="en">🇬🇧 English</strong> ·
+    <a href="readme/README_JA.md" lang="ja">🇯🇵 日本語</a> ·
+    <a href="readme/README_KO.md" lang="ko">🇰🇷 한국어</a>
+  </sub></p>
+  <p>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT License" /></a>
+    <img src="https://img.shields.io/badge/Commercial%20Use-100%25%20Free-2563eb?style=flat-square" alt="Commercial Use Free" />
+    <img src="https://img.shields.io/badge/GPU%20%2F%20Install-None%20Required-111827?style=flat-square" alt="No GPU Required" />
+    <img src="https://img.shields.io/badge/Privacy-100%25%20Browser--Local-0f766e?style=flat-square" alt="Browser Local" />
+  </p>
+</div>
+
+<p align="center">
+  <a href="https://robotvoicemaker.com/">
+    <img src="media/demo.gif" alt="Robot Voice Maker browser audio DSP studio tour: robot voice generator, 8-bit bitcrusher, VHS analog horror, and 1982 SAM synth" width="760" />
+  </a><br />
+  <sub>Zero sign-up · Zero server uploads (verifiable in DevTools) · Instant 16-bit PCM WAV &amp; 128 kbps MP3 export</sub>
+</p>
 
 Open-source JSON presets and a zero-dependency Web Audio API reference helper for generating **robot voices**, **1982 Software Automatic Mouth (SAM)** retro formant speech, **16-band synth vocoder vocals**, **VHS analog horror voices**, **overdriven voice distortion**, and **8-bit bitcrushed audio** completely client-side in the browser.
 
-All **40 presets** in this repository power the free, 100% browser-local audio studio at **[Robot Voice Maker](https://robotvoicemaker.com/)** (zero server uploads, instant WAV & MP3 export):
+## Live Browser Tools Powered by These Presets
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://robotvoicemaker.com/"><img src="media/studio-home.png" alt="Robot Voice Generator main studio with live oscilloscope" width="100%" /></a><br />
+      <strong><a href="https://robotvoicemaker.com/">Robot Voice Generator (Main Studio)</a></strong><br />
+      8 clean AI &amp; classic sci-fi robot presets from text, mic, or MP3/WAV files with live CRT oscilloscope &amp; WAV/MP3 export.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://robotvoicemaker.com/bitcrusher-online"><img src="media/bitcrusher-online.png" alt="Online 8-Bit Audio Bitcrusher with A/B bypass" width="100%" /></a><br />
+      <strong><a href="https://robotvoicemaker.com/bitcrusher-online">Online 8-Bit Audio Bitcrusher</a></strong><br />
+      Bit-depth quantization (1–16 bit), sample-rate decimation, low-pass filtering, and one-click A/B bypass comparison.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://robotvoicemaker.com/analog-horror-voice-generator"><img src="media/analog-horror.png" alt="VHS Analog Horror Voice Generator" width="100%" /></a><br />
+      <strong><a href="https://robotvoicemaker.com/analog-horror-voice-generator">Analog Horror &amp; VHS Voice Generator</a></strong><br />
+      8 trademark-free 1980s VHS tape hiss, capstan wow/flutter, EAS broadcast alert, and dark reverb presets.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://robotvoicemaker.com/sam-voice-generator"><img src="media/sam-synth.png" alt="1982 SAM Voice Generator Software Automatic Mouth" width="100%" /></a><br />
+      <strong><a href="https://robotvoicemaker.com/sam-voice-generator">1982 SAM Voice Generator</a></strong><br />
+      Authentic 1982 Software Automatic Mouth formant synth (<code>Speed</code>, <code>Pitch</code>, <code>Throat</code>, <code>Mouth</code>), Sing Mode &amp; editable Phonemes.
+    </td>
+  </tr>
+</table>
+
+### Full Studio Toolset (All 100% Free &amp; Client-Side)
 
 - **Main Studio**: [robot voice generator](https://robotvoicemaker.com/) — 8 clean AI & sci-fi robot presets (text-to-speech, mic, or MP3/WAV upload)
 - **Retro Formant Synth**: [1982 SAM voice generator](https://robotvoicemaker.com/sam-voice-generator) — authentic `sam-js` formant controls (`Speed`, `Pitch`, `Throat`, `Mouth`, Sing & Phonetic modes)
@@ -10,8 +68,20 @@ All **40 presets** in this repository power the free, 100% browser-local audio s
 - **16-Band Channel Vocoder**: [vocoder online](https://robotvoicemaker.com/vocoder-online) — 8/12/16-band Web Audio filter bank with polyphonic synth chord carriers & consonant clarity
 - **VHS Horror Audio**: [analog horror voice generator](https://robotvoicemaker.com/analog-horror-voice-generator) — 8 trademark-free VHS tape hiss, wow/flutter warble, EAS alert, and dark reverb presets
 - **WaveShaper Overdrive**: [voice distorter online](https://robotvoicemaker.com/voice-distorter-online) — 4x oversampled blown headset mic, bass boost, megaphone, and extreme fuzz with live A/B bypass
-- **Voice Pitch & Frequency Test**: [voice Hz test](https://robotvoicemaker.com/voice-hz-test) — browser-local voiced-only YIN F0 pitch tracker (`50–600 Hz`), musical note mapping, and PNG result card export
-- **Singing & Vocal Spectrogram**: [vocal analyzer](https://robotvoicemaker.com/vocal-analyzer) — live 1024-pt Hann FFT spectrogram (`80–6,000 Hz`), YIN F0 (`65–1,100 Hz`), 5-dimension vocal rating, EQ mixing tips, and PNG report card
+- **Sci-Fi & Radio Filters**: [alien voice changer](https://robotvoicemaker.com/alien-voice-changer) · [radio voice generator](https://robotvoicemaker.com/radio-voice-generator) · [creepy voice generator](https://robotvoicemaker.com/creepy-voice-generator)
+- **Voice Pitch & Vocal Spectrogram**: [voice Hz test](https://robotvoicemaker.com/voice-hz-test) · [vocal analyzer](https://robotvoicemaker.com/vocal-analyzer) — voiced-only YIN F0 pitch tracker (`50–600 Hz`), live 1024-pt Hann FFT spectrogram, and PNG report card export
+
+---
+
+## Why Browser DSP vs. Heavy Local AI Voice Apps?
+
+| Dimension | **Robot Voice Maker (Browser DSP)** | Heavy Local AI Desktop Apps (GPU Inference) |
+| :--- | :--- | :--- |
+| **Setup Time** | **0 seconds** — opens instantly in any browser tab | GB-scale model downloads + CUDA/MLX/Vulkan setup |
+| **Hardware** | Runs on any laptop, Chromebook, iPhone, or Android (**no GPU**) | Requires modern NVIDIA / Apple Silicon / high-RAM PC |
+| **Privacy** | **100% browser RAM processing** — zero server uploads | Local inference |
+| **Commercial Safety** | **100% free for commercial use** (MIT presets, zero voice-clone IP risk) | Many bundled weights are `CC-BY-NC` (non-commercial) & voice cloning carries legal risk |
+| **Best For** | Indie game SFX/dialogue, analog horror, YouTube/TikTok shorts, retro sci-fi | Long-form audiobooks & realistic human voice cloning |
 
 ---
 
@@ -26,6 +96,10 @@ robot-voice-dsp-presets/
 │   ├── vocoder-presets.json         # 6 Multi-band Web Audio channel vocoder presets
 │   ├── analog-horror-presets.json   # 8 VHS tape, EAS alert & found-footage horror presets
 │   └── voice-distorter-presets.json # 6 4x-oversampled WaveShaper audio distortion presets
+├── media/                           # Live studio GIF & 4 tool UI screenshots
+├── readme/
+│   ├── README_JA.md                 # Japanese README (日本語)
+│   └── README_KO.md                 # Korean README (한국어)
 ├── docs/                            # GitBook DSP Handbook source
 ├── examples/
 │   └── apply-dsp-preset.js          # Zero-dependency Web Audio API (OfflineAudioContext) helper
